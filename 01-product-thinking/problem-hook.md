@@ -1,21 +1,13 @@
 # Problem Hook & Value Proposition (Module 1)
 
-> **Module 1 · ★ Deliverable 1.** Repo file `01-product-thinking/problem-hook.md`, part of your submission.
-> Do the lab in the **Module 1 · Lab 2 Guide** (linked from the Module 1 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It becomes the **Problem, Value & Hypothesis** slide of your Module 6 final deck. (Your Module 1 · Lab 1 discovery map lands in `strategic-map.md`.)
-> If we do nothing for 12 months, the company will…
-> The user is currently forced to…
-> We must solve [business risk] by addressing [user pain]…
-> For **[who]**, we will **[value]** because **[urgent why]**.
-
 ## Responses
-- **Chosen path (StreamLine, RouteLogic or your own):** _(not filled in)_
-- **Strategic crisis: if the company does nothing for 12 months, what happens to its market position?:** _(not filled in)_
-- **Moment of misery: what is the user doing outside the product because it is not serving them?:** _(not filled in)_
-- **Problem hook: the business risk and user pain in one urgent sentence:** _(not filled in)_
-- **Value proposition: the new value of your initiative, and why it is urgent to launch now:** _(not filled in)_
+- **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** I am committing to StreamLine
+- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** If StreamLine does nothing, its huge catalog will become harder to navigate. Viewers will struggle to find content, engagement will stay stagnant, and churn will rise.
+- **Moment of misery, what is the user likely doing outside the product (Google, spreadsheets, a competitor) because your tool isn’t serving them?:** Viewers are likely switching to curated streaming services or using external search and recommendations sites to find something to watch, then watching it elsewhere because StreamLine's catalog is difficult to explore
+- **Problem hook, summarize the business risk and user pain into one urgent sentence.:** StreamLine’s growing catalog is making it harder for viewers to find something they want, pushing loyal, high-value subscribers to curated competitors and putting retention at risk.
+- **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** Spotlight would make it easier for viewers to find quality movies through collections picked by people, instead of searching through StreamLine’s 15,000 titles. I think it’s important to address this now because engagement has stalled, churn is rising, and viewers who care about discovery are starting to choose more curated services.
 
 ## Cold-read your own hook
-- **Is the business risk high enough to justify a new initiative?:** _(not filled in)_
-- **Is the moment of misery a systemic problem or an edge case?:** _(not filled in)_
-- **Does the value proposition remove the obstacle you identified?:** _(not filled in)_
+- **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** Engagement has plateaued and churn is rising, so the risk is concerning. But I’d want to see how much churn is tied to discovery problems and whether high-value viewers are leaving before committing to a new initiative.
+- **Is the moment of misery a systemic problem or just an edge case?:** The brief suggests it could affect more than a few viewers, since engagement is flat and curated competitors are gaining ground. But we still need user research showing that difficulty finding content is a common reason people disengage or cancel.
+- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** Curated collections could make discovery easier, but “human-curated” alone doesn’t prove viewers will find more relevant content or stay subscribed. I’d want to test whether Spotlight actually helps the target viewers find something they want to watch more quickly.
