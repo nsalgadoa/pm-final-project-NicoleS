@@ -1,33 +1,31 @@
 # Hypothesis & Success Metrics (Module 3)
 
-> **Module 3 · ★ Deliverable 3.** Repo file `03-analytics/hypothesis-and-metrics.md`, part of your submission.
-> Do the lab in the **Module 3 · Lab Guide** (linked from the Module 3 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It feeds the **Problem, Value & Hypothesis** slide of your Module 6 final deck.
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
-
 ## Pre-work · Hypothesis check
-- **Role: who you are solving for (from Module 2):** _(not filled in)_
-- **Goal: what this user is ultimately trying to achieve:** _(not filled in)_
-- **Friction / moment of misery: the specific pain blocking their goal:** _(not filled in)_
-- **Current workaround: the external tool or manual process they rely on (Module 2):** _(not filled in)_
-- **Problem hook: your one-sentence framing of the business crisis (Module 1):** _(not filled in)_
-- **Value proposition: the outcome your initiative promised to deliver (Module 1):** _(not filled in)_
+- **Role , who you are solving for (from M2):** Long-tenured, heavy StreamLine viewers like Priya, a subscriber of 14 years.
+- **Goal , what this user is ultimately trying to achieve:** Find something new and worthwhile to watch without spending a long time searching.
+- **Friction / moment of misery , the specific pain blocking their goal:** Priya scrolls through StreamLine’s roughly 15,000 titles for about 20 minutes, finds nothing appealing, and closes the app. Descriptive search can also return irrelevant results.
+- **Current workaround , the external tool or manual process they rely on (M2):** Priya gives up on StreamLine and watches a DVD instead. The broader concern is that viewers may turn to curated competitors or external recommendation sites, though that behavior hasn’t been confirmed for Priya.
+- **Problem Hook , your one-sentence framing of the business crisis (M1):** StreamLine’s growing catalog is making it harder for viewers to find something they want, pushing loyal, high-value subscribers toward alternatives and putting retention at risk.
+- **Value Proposition , the outcome your initiative promised to deliver (M1):** Spotlight helps viewers find quality movies through human-picked collections, instead of searching across StreamLine’s 15,000 titles. It matters now because engagement has stalled, churn is rising, and viewers who value discovery are starting to choose more curated services.
 
 ## Read your data snapshots
-- **Funnel data: does it confirm your Module 2 friction point?:** _(not filled in)_
-- **Retention patterns: do they match the workaround your persona used?:** _(not filled in)_
-- **LTV gap and content mix: do they confirm the moment of misery your persona described?:** _(not filled in)_
-- **Tool adoption: does low adoption confirm your persona is burdened by tools they do not use?:** _(not filled in)_
-- **Workflow data: does it match the manual process you documented in Module 2?:** _(not filled in)_
-- **CSAT heatmap: which cell maps most directly to your persona's friction?:** _(not filled in)_
+- **Does the funnel data confirm your M2 friction point, or does it tell a different story? Note where the numbers align with the qualitative pain you found and where they diverge.:** Yes, it confirms Priya's experience of spending 20 minutes browsing without finding something to watch and it fits the drop from 71% who brows titles to 29& who start playing. There is then a decline in search then play, from 41% to 34%.
+- **Do the retention patterns align with the workaround your M2 persona used to find content? Note what the Mo. 0→1 drop suggests about the onboarding experience your persona described as frustrating.:** It partly aligns with my M2 persona. Full-Library cohorts retain 63–68% by Month 1, while Spotlight cohorts retain 74–79%, suggesting better discovery may support retention, but the data doesn’t show that Priya’s specific behavior caused churn.
+The early drop in users from month 0 to 1 shoes there is an early retention and adoption problem beyond content discovery.
+- **Does the LTV gap and the content mix (61% trending for Wanderers) confirm the moment of misery your persona described? Note which segment your persona is in and whether the data confirms their pain.:** The data doesn’t closely match Priya’s segment. As a long-tenured, heavy viewer, she resembles Power Users, who have the highest LTV and most sessions, already watch the most curated content, and have low churn even without Spotlight exposure. Her difficulty finding something worthwhile is real, but this snapshot suggests she may not be the highest-leverage segment for a retention-focused initiative.
+
+Wanderers look more like the opportunity: they make up 41% of the base, have the lowest LTV and fewest sessions, and watch mostly trending content. Their churn is 22 points lower when exposed to Spotlight. That suggests testing whether Spotlight can help less-engaged viewers discover curated content may have greater business impact than focusing only on Priya-like loyal users. The snapshot shows an association; it doesn’t establish that Spotlight caused the churn difference.
+- **Does the low adoption confirm your persona is burdened by tools they don’t use? Note whether the low scheduling adoption (42%) for coordinators matches your M2 moment of misery.:** _(not filled in)_
+- **Does the workflow data match the manual process or hack you documented in M2? Note whether the specific drop-offs or time gaps explain why your persona avoids the digital tool.:** _(not filled in)_
+- **Look at the CSAT heatmap. Which specific cell most directly maps to your persona’s friction? Note how the NPS trend justifies the urgency of your M1 Problem Hook.:** _(not filled in)_
 
 ## Step 3 · Craft your hypothesis
-- **Qualitative evidence (Module 2): the specific friction for your persona:** _(not filled in)_
-- **Quantitative evidence (Module 3): the metric or data point that confirms the pain, with the number:** _(not filled in)_
-- **Persona: role, goal and the friction you confirmed:** _(not filled in)_
-- **Problem you are solving: one sentence on the friction this initiative removes:** _(not filled in)_
-- **Strategic outcome: the behavior change you expect, and how it maps to retention, revenue or churn:** _(not filled in)_
-- **Primary success metric: the leading indicator that tells you the gap is closing:** _(not filled in)_
-- **Guardrail metric: the metric that must not drop:** _(not filled in)_
-- **Decision window: how much time or data before you scale, pivot or kill:** _(not filled in)_
-- **Your full hypothesis sentence: name the metric, the persona and the outcome:** _(not filled in)_
+- **Qualitative evidence (from M2) , quote the specific friction / moment of misery for your persona:** Priya said, “I open the app, scroll for like twenty minutes, and close it without watching anything. There’s 15,000 titles but nothing I actually want. I ended up going back to a DVD.”
+- **Quantitative evidence (from M3) , name the metric or data point that confirms the pain; cite the number:** In the funnel, 71% browse titles but only 29% start playing; search-then-play fell from 41% to 34%. Wanderers, who make up 41% of the base, show 22 points lower churn when exposed to Spotlight. That exposure pattern is promising, but doesn’t prove Spotlight caused the difference.
+- **Persona , role, goal, and the friction you confirmed in the reconciliation steps:** Priya: a long-tenured, heavy viewer who wants to find something worthwhile without a long search. The segment data suggests she resembles a Power User, who already has high LTV and low churn. Wanderers appear to be the higher-leverage target: they have fewer sessions, lower LTV, and watch mostly trending content.
+- **Problem you are solving , one sentence describing the specific friction this initiative removes:** Less-engaged viewers struggle to move from browsing a large catalog to finding a worthwhile movie to watch.
+- **Strategic outcome , what behaviour change do you expect, and how does it map to retention / revenue / churn?:** More Wanderers find and start watching curated titles, increasing engagement and, over time, improving retention and reducing churn.
+- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** Wanderer title-start rate after Spotlight exposure—the share who start a title after viewing a curated collection.
+- **Guardrail metric (product signal) , the metric that must NOT drop; it protects your existing base:** Power User sessions per week should not materially decline, so improving discovery for Wanderers doesn’t harm the existing highly engaged base.
+- **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** Run a controlled test long enough to measure title starts and at least 30-day retention; set the sample size and minimum detectable lift before launch. Review results before expanding Spotlight to more viewers.
+- **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** Based on Priya’s discovery frustration and the stronger Spotlight retention pattern among exposed viewers, I believe that showing human-picked Spotlight collections to Wanderers will increase their title-start rate by at least 10%, supporting stronger engagement and retention. I will protect Power User sessions per week and make a go/no-go decision after a 12-week test, including at least 30 days of retention data; the 10% lift is a proposed test target to validate against the baseline before launch.
