@@ -29,3 +29,7 @@
    - User Action: Starts the movie in StreamLine → watches without closing the app or returning to DVDs.
    - Internal State: Satisfied; StreamLine’s curated identity feels worth returning to.
    - Pain Point Addressed: Avoids abandoning streaming when discovery fails.
+Competitive advantages over the manual workaround
+- Spotlight gives Priya a focused starting point instead of another long search through titles or DVDs.
+- People-picked collections offer editorial judgment that unreliable descriptive search may not provide.
+- Priya can discover and watch in StreamLine without switching back to DVDs.
